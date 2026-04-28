@@ -1,0 +1,16 @@
+INFO:     Started server process [14261]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59836 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47482 - "GET / HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:47482 - "GET /assets/index-CiRAP_CW.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:47498 - "GET /assets/index-BA6j2T48.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:47498 - "GET /api/samples HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47498 - "GET /api/samples/adult_income.csv HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47498 - "POST /api/audit/adult_income?target=income_binary&protected_attrs=age&protected_attrs=sex&protected_attrs=race&protected_attrs=marital_status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42292 - "POST /api/gemini-insights HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [14261]
